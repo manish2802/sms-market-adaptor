@@ -1,0 +1,29 @@
+server:
+  port: 9010
+spring:
+  application:
+    name: sms-maket-adaptor
+
+  kafka:
+    bootstrap-servers: localhost:9092
+
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+      acks: all
+      retries: 10
+
+adapter:
+  exchange:
+    host: localhost
+    port: 9101
+    reconnect-delay-ms: 5000
+
+  kafka:
+    topic: stock-quotes
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
