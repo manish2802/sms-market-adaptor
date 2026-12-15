@@ -15,7 +15,7 @@ spring:
 
 adapter:
   exchange:
-    host: localhost
+    host: sms-market-adaptor
     port: 9101
     reconnect-delay-ms: 5000
 
