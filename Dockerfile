@@ -5,6 +5,6 @@ WORKDIR /app
 COPY target/*.jar smsmaketadaptor.jar
 
 
-EXPOSE 9010
+EXPOSE 9101
 
 ENTRYPOINT ["java","-jar","smsmaketadaptor.jar"]
