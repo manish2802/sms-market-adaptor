@@ -15,7 +15,7 @@ spring:
 
 adapter:
   exchange:
-    host: sms-dummy-exchange-service
+    host: sms-nsebse-exchange
     port: 9101
     reconnect-delay-ms: 5000
 
